@@ -1,4 +1,9 @@
 CONVERSATIONAL PREGNANCY INFORMATION ASSISTANT
+group members 
+BRYAN JAY ESCALATE 
+KENNETH M. BESO
+JILWIN JOSEPH LHIAN P ESTOYA 
+
 
 A Django-Based Conversational Pregnancy Information Assistant
 
